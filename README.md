@@ -1,4 +1,4 @@
-[💬 Telegram 交流群](https://t.me/kejikkkcom) | [📺 YouTube 频道：科技KKK](https://www.youtube.com/@%E7%A7%91%E6%8A%80KKK)
+[project-contact](https://example.invalid/contact) | [project-contact](https://example.invalid/contact)
 
 ---
 
